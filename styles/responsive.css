@@ -1,0 +1,271 @@
+@media (max-width: 768px){
+   /*=========== nav start===========*/
+    nav{
+    padding: 10px;
+   }
+
+    nav .menu{
+        display: none;
+    }
+
+    nav .mobile-menu{
+    display: block;
+    font-size:35px ;
+    cursor:pointer ;
+    padding-right: 25px;
+   }
+
+   nav .svg{
+    display: none;
+   }
+
+   nav .logo{
+    padding-left: 15px;
+   }
+
+   /*============== nav end==========*/
+
+   /*============== hero start======*/
+    #hero .var h6{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.11em;
+    margin-top: 10px;
+    margin-left: 10px;
+    }
+
+    #hero .var h2{
+    font-size: 20px;
+    margin-left: 10px;
+    margin-top: 10px;
+    }
+
+    #hero .var p{
+    font-size: 9px;
+    line-height: 110%;
+    color: #333;
+    margin-left: 10px;
+    margin-top: 5px;
+    }
+
+    #hero .var a{
+    font-size: 8px;
+    margin-left: 10px;
+    margin-top: 10px;
+    padding: 8px 15px;
+    
+    }
+
+   /*============== hero end========*/
+  /*============== range start=======*/
+  #range .var .col{
+    width: 100%;
+    margin: 10px 15px;
+    }
+
+    #range .header h1{
+    font-size: 20px;
+    margin-top: 30px;
+    }
+
+    #range .header p{
+    font-size: 15px;
+    padding: 0px 5px;
+    margin-bottom: 30px;
+    }
+
+    
+   #range .col h2{  
+    font-size: 20px;
+   }
+
+  /*============== range end=========*/
+
+  /*============= product start========*/
+  #product .header h2{
+    font-size: 20px;
+    margin: 10px 0px;
+    }
+
+    
+   #product .var{
+    width: 100% ;
+    gap: 10px;
+    padding: 0px 50px;
+    }
+
+    #product .style{
+    width: calc(50% - 15px);
+    margin-bottom: 15px;
+    border-radius: 20px;
+    overflow: hidden;
+    }
+
+    
+#product .style h3{
+    font-size: 15px;
+    line-height: 110%;
+    color: #3a3a3a;
+    padding: 8px 0px 5px 8px;
+    
+    }
+
+    #product .style p{
+    font-size: 13px;
+    line-height: 110%;
+    padding:0px 0px 8px 8px ;
+    }
+    #product .style h4{
+    font-size: 12px;
+    line-height: 110%;
+    padding-left: 10px;
+    padding-bottom: 20px;
+    }
+
+    #product .style span{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 150%;
+    margin-left: 5px;
+    }
+
+    #product .style h6{
+    font-size: 11px;
+    right: 20px;
+    top:30px ;
+    width: 35px;
+    height: 35px;
+    }
+
+    #product .last a{
+    font-size: 13px;
+    padding: 10px 30px;
+    }
+    
+
+
+  /*============product end============*/
+
+  /*========== room start==============*/
+  #room .beauti {
+    width: 100%;
+  }
+
+  
+#room .beauti h1{
+    font-size: 20px;
+  }
+
+  #room .beauti p{
+    font-size: 11px;
+  }
+
+  
+#room .beauti a{
+    font-size: 11px;
+    margin-top:40px ;
+    padding: 10px 20px;
+  }
+
+
+  
+#room .img-1{
+  width: 80%;
+  height: 80%;    
+  }
+
+  
+#room .img-2{
+   width:80%;
+   height: 80%;
+   margin-bottom: 40px;
+  }
+  /*========== room end===============*/
+  /*==============furniture==========*/
+   #furniture .row{
+    width: 100%;
+    margin-top: 50px;
+    }
+
+    #furniture .row img{
+    width: 100%;
+    
+  
+   }
+  /*============== furniture========*/
+
+  /*==============end===============*/
+
+  #end .furniro{
+    width: 100%;
+  }
+
+  #end .furniro h2{
+    font-size: 19px;
+    padding: 20px 0px 20px 30px;
+  }
+
+  #end .furniro p{
+    font-size: 12px;
+    padding-left:30px ;
+    margin-top: 10px;
+  }
+
+  
+#end .links{
+    width: 100%;
+    padding-left: 30px;
+  }
+
+  #end .links h2{
+    font-size: 12px;
+    padding-top:10px ;
+  }
+
+  #end .links h3{
+    font-size: 12px;
+    padding: 0px 0px 0px ;
+  }
+
+  
+#end .help{
+    width: 100%;
+    padding-left: 30px;
+  }
+
+  
+#end .help h2{
+    font-size: 12px;
+    padding-top:10px ;
+  }
+
+  #end .help h3{
+    font-size: 16px;
+    padding: 0px 0px 0px ;
+  }
+
+  
+#end .email h3{
+    font-size: 12px;
+    padding: 0px 0px 0px 30px ;
+  }
+
+  #end .email .for{
+    font-size: 12px;
+    margin-top: 10px;
+    margin-left: 30px;
+  }
+
+#end .email .span{
+    padding-left: 4px;
+  }
+#end .hr{
+   font-size: 12px;
+   margin: 15px 0px 10px 50px;
+  }
+
+}
+
+
